@@ -1,2 +1,2 @@
-Welcome to the Reci-pa-ispeci wiki!
+Dobrodošli u Reci-pa-ispeci wiki!
 

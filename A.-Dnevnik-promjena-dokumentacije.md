@@ -1,0 +1,9 @@
+| **Rev.** | **Opis promjene/dodatka** | **Autori**     | **Datum**   |
+|----------|----------------------------|----------------|-------------|
+| 0.1      | Napravljen tamplate i Github     | grupno      | 23.10.2024.  |
+| 0.2      | Napravljen Github Wiki      | Patrik Krčma      | 31.10.2024.  |
+| 0.3      | Napravljena specifikacija zahtjeva sustava  |       Patrik Krčma         |      07.11.2024.       |
+| 0.4      | Napravljena opis projektnog zadatka  |       Fran Čopčić        |      08.11.2024.       |
+| 0.5      | Napravljena dnevnik promjena dokumentacije  |       Fran Čopčić         |      08.11.2024.       |
+| 0.6      | Napravljena prikaz aktivnosti grupe  |       Fran Čopčić        |      08.11.2024.       |
+| 0.7      | Napravljena folder za fotografije na wikiju  |       Fran Čopčić        |      08.11.2024.       |

@@ -7,3 +7,4 @@
 | 0.5      | Napravljena dnevnik promjena dokumentacije  |       Fran Čopčić         |      08.11.2024.       |
 | 0.6      | Napravljena prikaz aktivnosti grupe  |       Fran Čopčić        |      08.11.2024.       |
 | 0.7      | Napravljena folder za fotografije na wikiju  |       Fran Čopčić        |      08.11.2024.       |
+| 0.8      | Napravljena analiza zahtjeva  |       Fran Čopčić        |      10.11.2024.       |

@@ -6,8 +6,8 @@
 
 # Reci-pa-ispeci
 
-Tim: TG07.2
+### Tim: TG07.2
 
-Reci-pa-ispeci
+### Reci-pa-ispeci
 
-Nastavnik: Vlado Sruk
+### Nastavnik: Vlado Sruk

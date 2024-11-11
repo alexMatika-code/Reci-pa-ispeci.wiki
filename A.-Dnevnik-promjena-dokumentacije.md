@@ -9,3 +9,4 @@
 | 0.7      | Napravljena folder za fotografije na wikiju  |       Fran Čopčić        |      08.11.2024.       |
 | 0.8      | Napravljena analiza zahtjeva  |       Fran Čopčić        |      10.11.2024.       |
 | 0.9      | Napravljene promjene obrazaca uporabe      | Patrik Krčma      | 10.11.2024.  |
+| 1.0      | Napravljeni dijagrami obrazaca uporabe      | Patrik Krčma      | 10.11.2024.  |

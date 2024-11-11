@@ -10,3 +10,4 @@
 | 0.8      | Napravljena analiza zahtjeva  |       Fran Čopčić        |      10.11.2024.       |
 | 0.9      | Napravljene promjene obrazaca uporabe      | Patrik Krčma      | 10.11.2024.  |
 | 1.0      | Napravljeni dijagrami obrazaca uporabe      | Patrik Krčma      | 10.11.2024.  |
+| 1.1      | Uređivanje wikija i dodavanje rješenja na wiki     | Patrik Krčma      | 11.11.2024.  |

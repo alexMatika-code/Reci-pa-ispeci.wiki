@@ -13,3 +13,4 @@
 | 1.1      | Uređivanje wikija i dodavanje rješenja na wiki     | Patrik Krčma      | 11.11.2024.  |
 | 1.2      | Napravljeni i dodani sekvencijski dijagrami     | Patrik Krčma      | 11.11.2024. i 12.11.2024. |
 | 1.3      | Ažuriran izgled wiki-a po novom predlošku profesora     | Patrik Krčma      | 24.12.2024. |
+| 1.4      |Dodan dijagram stanja     | Patrik Krčma      | 11.1.2025. |

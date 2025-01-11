@@ -5,3 +5,4 @@
 1. I. Marsic, Software engineering book“, Department of Electrical and Computer Engineering, Rutgers University, [http://www.ece.rutgers.edu/˜marsic/](http://www.ece.rutgers.edu/%CB%9Cmarsic/) books/SE
 1. The Unified Modeling Language, https://www.uml-diagrams.org/
 1. Visual Paradigm online, https://www.visual-paradigm.com/
+1. [draw.io] (https://app.diagrams.net/) alat za crtanje dijagrama

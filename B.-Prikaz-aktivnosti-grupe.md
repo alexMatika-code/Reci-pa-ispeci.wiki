@@ -43,6 +43,22 @@
   - dodavanje završnih funkcionalnosti prve predaje
   - dogovor o prezentiranju prve predaje
 
+### 6. Sastanak
+
+- **Datum**: 17.12.2024.
+- **Prisustvovali**: Matija Lovreković, Alex Matika, Franko Ćosić, Marta Leš, Patrik Krčma, Fran Čopčić, Milan Vidaković
+- **Teme sastanka**:
+  - podjela zadataka na projektu u drugom ciklusu
+
+### 7. Sastanak
+
+- **Datum**: 13.01.2025.
+- **Prisustvovali**: Matija Lovreković, Alex Matika, Franko Ćosić, Marta Leš, Patrik Krčma, Fran Čopčić, Milan Vidaković
+- **Teme sastanka**:
+  - predstavljanje dosadašnjega doprinosa članova tima
+  - analiza i planiranje preostalih zadataka do završetka projekta
+
+
 # Tablica aktivnosti
 | **Zadatak**                          | **Matija Lovreković** | **Alex Matika** | **Franko Ćosić** | **Marta Leš** | **Patrik Krčma** | **Fran Čopčić** | **Milan Vidaković** |
 |--------------------------------------|-----------------------|-----------------|------------------|---------------|------------------|-----------------|---------------------|

@@ -20,4 +20,4 @@
 | 1.8      | Uređivanje funkcionalnih zahtjeva |       Fran Čopčić        |      15.01.2025.       |
 | 1.9      | Ispravljanje sitnih pogrešaka kod dijagrama komponenata i popunjavanje uputa za puštanje aplikacije u pogon |       Fran Čopčić        |      16.01.2025.       |
 | 2.0      | Dodavanje opisa slikama u uputama za puštanje u pogon |       Fran Čopčić        |      17.01.2025.       |
-| 2.1      | Ažuriranje dnevnika sastajanja. |       Fran Čopčić        |      17.01.2025.       |
+| 2.1      | Ažuriranje dnevnika sastajanja |       Fran Čopčić        |      17.01.2025.       |

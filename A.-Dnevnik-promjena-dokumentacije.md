@@ -13,5 +13,10 @@
 | 1.1      | Uređivanje wikija i dodavanje rješenja na wiki     | Patrik Krčma      | 11.11.2024.  |
 | 1.2      | Napravljeni i dodani sekvencijski dijagrami     | Patrik Krčma      | 11.11.2024. i 12.11.2024. |
 | 1.3      | Ažuriran izgled wiki-a po novom predlošku profesora     | Patrik Krčma      | 24.12.2024. |
-| 1.4      | Dodan dijagram stanja i opis, kratko ažuriranje 3. točke     | Patrik Krčma      | 11.1.2025. |
-| 1.5      | Dodan dijagram aktivnosti i  njegov opis     | Patrik Krčma      | 11.1.2025. |
+| 1.4      | Dodan dijagram stanja i opis, kratko ažuriranje 3. točke     | Patrik Krčma      | 11.01.2025. |
+| 1.5      | Dodan dijagram aktivnosti i  njegov opis     | Patrik Krčma      | 11.01.2025. |
+| 1.6      | Dodani dijagrami komponenata i razmještaja te njihov opis |       Fran Čopčić        |      14.01.2025.       |
+| 1.7      | Dodavanje opisa instalacije u uputama za puštanje u pogon |       Fran Čopčić        |      14.01.2025.       |
+| 1.8      | Uređivanje funkcionalnih zahtjeva |       Fran Čopčić        |      15.01.2025.       |
+| 1.9      | Ispravljanje sitnih pogrešaka kod dijagrama komponenata i popunjavanje uputa za puštanje aplikacije u pogon |       Fran Čopčić        |      16.01.2025.       |
+| 2.0      | Dodavanje opisa slikama u uputama za puštanje u pogon |       Fran Čopčić        |      17.01.2025.       |

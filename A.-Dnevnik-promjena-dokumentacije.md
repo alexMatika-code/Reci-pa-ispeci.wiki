@@ -21,3 +21,5 @@
 | 1.9      | Ispravljanje sitnih pogrešaka kod dijagrama komponenata i popunjavanje uputa za puštanje aplikacije u pogon |       Fran Čopčić        |      16.01.2025.       |
 | 2.0      | Dodavanje opisa slikama u uputama za puštanje u pogon |       Fran Čopčić        |      17.01.2025.       |
 | 2.1      | Ažuriranje dnevnika sastajanja |       Fran Čopčić        |      17.01.2025.       |
+| 2.2      | Dodane "Korištene tehnologije i alati"     | Patrik Krčma      | 18.01.2025. |
+| 2.3      | Izmijenjene uključenosti ključnih funkcionalnosti u obrascima uporabe     | Patrik Krčma      | 18.01.2025. |

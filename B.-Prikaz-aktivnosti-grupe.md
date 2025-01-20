@@ -67,15 +67,15 @@
 | Funkcionalni zahtjevi               |                       |                 |                  |               |                  |         3        |                     |
 | Ostali zahtjevi                     |                       |                 |                  |               |                  |          1       |                     |
 | Dizajn aplikacije                   |        1               |                 |                  |      10         |      2            |         6        |                     |
-| Opis pojedinih obrazaca             |                       |                 |                  |               |       5           |                 |                     |
-| Dijagram obrazaca                   |                       |                 |                  |               |        4          |                 |                     |
-| Sekvencijski dijagrami              |                       |                 |                  |               |         4         |                 |                     |
+| Opis pojedinih obrazaca             |                       |                 |                  |               |       6           |                 |                     |
+| Dijagram obrazaca                   |                       |                 |                  |               |        6          |                 |                     |
+| Sekvencijski dijagrami              |                       |                 |                  |               |         5         |                 |                     |
 | Dionici                             |                       |                 |                  |               |                  |         2        |                     |
 | Arhitektura i dizajn sustava        |                       |        2         |         1       |       3        |                  |                 |                    3 |
 | Baza podataka                       |                       |         1      |                  |         3       |                  |                 |                     |
 | Dijagram razreda                    |                       |                 |                  |        12       |                  |                 |                     |
-| Dijagram stanja                     |                       |                 |                  |               |                  |                 |                     |
-| Dijagram aktivnosti                 |                       |                 |                  |               |                  |                 |                     |
+| Dijagram stanja                     |                       |                 |                  |               |          7        |                 |                     |
+| Dijagram aktivnosti                 |                       |                 |                  |               |          5        |                 |                     |
 | Dijagram komponenti                 |                       |                 |                  |               |                  |                 |                     |
 | Dijagram razmještaja                |                       |                 |                  |               |                  |                 |                     |
 | Upute za puštanje u pogon           |                       |                 |                  |               |                  |                 |                     |

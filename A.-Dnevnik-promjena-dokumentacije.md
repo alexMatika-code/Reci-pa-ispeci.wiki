@@ -23,3 +23,4 @@
 | 2.1      | Ažuriranje dnevnika sastajanja |       Fran Čopčić        |      17.01.2025.       |
 | 2.2      | Dodane "Korištene tehnologije i alati"     | Patrik Krčma      | 18.01.2025. |
 | 2.3      | Izmijenjene uključenosti ključnih funkcionalnosti u obrascima uporabe     | Patrik Krčma      | 18.01.2025. |
+| 2.4      | Izmijenjeni detalji popisa korištenih alata i tehnologija    | Patrik Krčma      | 20.01.2025. |

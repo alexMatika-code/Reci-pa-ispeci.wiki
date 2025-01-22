@@ -88,3 +88,35 @@
 | Spajanje s bazom podataka           |                       |                 |         2         |               |                  |                 |                     |
 | Backend                             |          2             |        3        |       23         |               |                  |                 |             15        |
 | Frontend                            |           25            |        20        |       1         |               |                  |                 |                     |
+
+# Dijagram pregleda promjena
+
+Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom na stavku Contributors.
+
+# Ključni izazovi i rješenja
+
+### Opis izazova
+**_1. Tehnički problemi:_**
+
+* Implementacija autorizacije putem Google OAuth 2.0 servisa prilikom deploya
+* Problemi s deployanjem same aplikacije
+
+**_2. Manjak iskustva:_**
+
+**Članovi tima nisu imali dovoljno iskustva u radu s alatima i tehnologijama korištenima u projektu**
+**Nedostatak iskustva u timskom radu**
+
+### Rješenja
+
+_**Rješavanje tehničkih problema:**_
+
+* Problemi s autorizacijom i deployem riješeni su dodatnim angažmanom članova tima i konzultacijama s projektnim asistentima
+
+_**Poboljšanje timske suradnje:**_
+
+* Redoviti sastanci i otvorena komunikacija unutar tima dovelo je do bolje koordinacije i smanjenja nesporazuma
+* Kroz suradnju članovi su naučili koristiti nove alate i metode, što je rezultiralo poboljšanjem timske dinamike
+
+### Zaključno
+
+Unatoč izazovima, projekt je uspješno završen u zadanom vremenskom okviru. Kroz projekt su ostvarene sve planirane funkcionalnosti, uključujući sustav recepata, hijerarhiju korisnika i integraciju chat sustava. Tim je razvio vrijedne vještine u timskoj suradnji, rješavanju problema i radu s naprednim tehnologijama.

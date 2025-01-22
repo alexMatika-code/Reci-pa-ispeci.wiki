@@ -24,4 +24,5 @@
 | 2.2      | Dodane "Korištene tehnologije i alati"     | Patrik Krčma      | 18.01.2025. |
 | 2.3      | Izmijenjene uključenosti ključnih funkcionalnosti u obrascima uporabe     | Patrik Krčma      | 18.01.2025. |
 | 2.4      | Izmijenjeni detalji popisa korištenih alata i tehnologija    | Patrik Krčma      | 20.01.2025. |
-| 2.4      | Unos sadržaja pod točku "Ispitivanje komponenti"  | Fran Čopčić      | 22.01.2025. |
+| 2.5      | Unos sadržaja pod točku "Ispitivanje komponenti"  | Fran Čopčić      | 22.01.2025. |
+| 2.6      | Dodavanje ključnih izazova i rješenja.  | Fran Čopčić      | 22.01.2025. |

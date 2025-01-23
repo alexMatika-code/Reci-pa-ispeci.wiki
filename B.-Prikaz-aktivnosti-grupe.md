@@ -96,8 +96,8 @@
 | Deployment                          |              8         |       4          |       1         |               |                  |                 |                     |
 | Izrada baze podataka                |                       |                 |         2       |               |                  |                 |                    |
 | Spajanje s bazom podataka           |                       |                 |         2         |               |                  |                 |                     |
-| Ispitivanje komponenti i sustava           |                       |                 |                  |               |                  |                 
-| Backend                             |          2             |        3        |       23         |               |                  |                 |             15        |
+| Ispitivanje komponenti i sustava           |                       |                 |                  |               |                  |         | 5 |        
+| Backend                             |          2             |        3        |       23         |               |                  |                 |             25        |
 | Frontend                            |           65            |        20        |       1         |               |                  |                 |                     |
 
 # Dijagram pregleda promjena

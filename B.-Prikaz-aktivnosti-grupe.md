@@ -58,15 +58,22 @@
   - predstavljanje dosadašnjega doprinosa članova tima
   - analiza i planiranje preostalih zadataka do završetka projekta
 
+### 8. Sastanak
+
+- **Datum**: 23.01.2025.
+- **Prisustvovali**: Matija Lovreković, Alex Matika, Franko Ćosić, Marta Leš, Patrik Krčma, Fran Čopčić, Milan Vidaković
+- **Teme sastanka**:
+  - konačni popravci aplikacije 
+  - dogovor u vezi prezentiranja projekta 28.1.
 
 # Tablica aktivnosti
 | **Zadatak**                          | **Matija Lovreković** | **Alex Matika** | **Franko Ćosić** | **Marta Leš** | **Patrik Krčma** | **Fran Čopčić** | **Milan Vidaković** |
 |--------------------------------------|-----------------------|-----------------|------------------|---------------|------------------|-----------------|---------------------|
-| Upravljanje projektom               |              8         |                 |                  |               |                  |                 |                     |
+| Upravljanje projektom               |              23         |                 |                  |               |                  |                 |                     |
 | Opis projektnog zadatka             |                       |        1         |                  |               |                  |         6        |                     |
 | Funkcionalni zahtjevi               |                       |                 |                  |               |                  |         3        |                     |
 | Ostali zahtjevi                     |                       |                 |                  |               |                  |          1       |                     |
-| Dizajn aplikacije                   |        1               |                 |                  |      10         |      2            |         6        |                     |
+| Dizajn aplikacije                   |        5               |                 |                  |      10         |      2            |         6        |                     |
 | Opis pojedinih obrazaca             |                       |                 |                  |               |         8         |                 |                     |
 | Dijagram obrazaca                   |                       |                 |                  |               |        6          |                 |                     |
 | Sekvencijski dijagrami              |                       |                 |                  |               |         5         |                 |                     |
@@ -81,13 +88,13 @@
 | Upute za puštanje u pogon           |                       |                 |                  |               |                  |                 |                     |
 | Dnevnik sastajanja                  |                       |                 |                  |               |                  |        1         |                     |
 | Popis literature                    |                       |                 |                  |               |                  |         1        |                     |
-| Sastanci                            |          5             |         5        |        5          |      5         |       5           |      5           |         5            |
-| Istraživanje informacija i tehnologija |         4              |        2         |        2          |    4           |       9           |      3           |          10           |
-| Deployment                          |              5         |       4          |       1         |               |                  |                 |                     |
+| Sastanci                            |          12             |         12        |        12          |      12         |       12           |      12           |         12            |
+| Istraživanje informacija i tehnologija |         5              |        2         |        2          |    4           |       9           |      3           |          10           |
+| Deployment                          |              8         |       4          |       1         |               |                  |                 |                     |
 | Izrada baze podataka                |                       |                 |         2       |               |                  |                 |                    |
 | Spajanje s bazom podataka           |                       |                 |         2         |               |                  |                 |                     |
 | Backend                             |          2             |        3        |       23         |               |                  |                 |             15        |
-| Frontend                            |           25            |        20        |       1         |               |                  |                 |                     |
+| Frontend                            |           65            |        20        |       1         |               |                  |                 |                     |
 
 # Dijagram pregleda promjena
 

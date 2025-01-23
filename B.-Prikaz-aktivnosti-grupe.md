@@ -85,7 +85,10 @@
 | Dijagram aktivnosti                 |                       |                 |                  |               |          5        |                 |                     |
 | Dijagram komponenti                 |                       |                 |                  |               |                  |                 |                     |
 | Dijagram razmještaja                |                       |                 |                  |               |                  |                 |                     |
+| Popis korištenih tehnologija i aplikacija           |                       |                 |                  |               |        4          |                 
 | Upute za puštanje u pogon           |                       |                 |                  |               |                  |                 |                     |
+| Zaključak           |                       |                 |                  |               |         1         |  
+| Izrada prezentacije           |                       |                 |                  |               |       2           |                               
 | Dnevnik sastajanja                  |                       |                 |                  |               |                  |        1         |                     |
 | Popis literature                    |                       |                 |                  |               |                  |         1        |                     |
 | Sastanci                            |          12             |         12        |        12          |      12         |       12           |      12           |         12            |
@@ -93,6 +96,7 @@
 | Deployment                          |              8         |       4          |       1         |               |                  |                 |                     |
 | Izrada baze podataka                |                       |                 |         2       |               |                  |                 |                    |
 | Spajanje s bazom podataka           |                       |                 |         2         |               |                  |                 |                     |
+| Ispitivanje komponenti i sustava           |                       |                 |                  |               |                  |                 
 | Backend                             |          2             |        3        |       23         |               |                  |                 |             15        |
 | Frontend                            |           65            |        20        |       1         |               |                  |                 |                     |
 

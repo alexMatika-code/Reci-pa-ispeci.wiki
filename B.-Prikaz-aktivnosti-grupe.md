@@ -87,7 +87,7 @@
 | Dijagram razmještaja                |                       |                 |                  |               |                  |         4        |                     |
 | Popis korištenih tehnologija i aplikacija           |                       |                 |                  |               |        4          |                 
 | Upute za puštanje u pogon           |                       |                 |                  |               |                  |      6           |                     |
-| Zaključak           |                       |                 |                  |               |         1         |  
+| Zaključak           |                       |                 |                  |               |         2         |  
 | Izrada prezentacije           |                       |                 |                  |               |       2           |                               
 | Dnevnik sastajanja                  |                       |                 |                  |               |                  |        2         |                     |
 | Popis literature                    |                       |                 |                  |               |                  |         1        |                     |
@@ -96,7 +96,7 @@
 | Deployment                          |              8         |       25          |       5         |               |                  |                 |                     |
 | Izrada baze podataka                |                       |                 |         4       |               |                  |                 |                    |
 | Spajanje s bazom podataka           |                       |                 |         3         |               |                  |                 |                     |
-| Ispitivanje komponenti i sustava           |                       |       2          |                  |               |                  |    1     | 5 |        
+| Ispitivanje komponenti i sustava           |                       |       2          |                  |               |        1          |    1     | 5 |        
 | Backend                             |          2             |        10        |       58         |               |                  |                 |             25        |
 | Frontend                            |           65            |        20        |       1         |               |                  |                 |                     |
 

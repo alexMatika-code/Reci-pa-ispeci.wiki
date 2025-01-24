@@ -6,3 +6,5 @@
 1. The Unified Modeling Language, https://www.uml-diagrams.org/
 1. Visual Paradigm online, https://www.visual-paradigm.com/
 1. [draw.io] (https://app.diagrams.net/) alat za crtanje dijagrama
+1. YouTube (https://www.youtube.com/)
+1. Wiki profesora Sruka https://github.com/VladoSruk/Programsko-inzenjerstvo/wiki

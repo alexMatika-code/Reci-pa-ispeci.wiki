@@ -71,8 +71,8 @@
 |--------------------------------------|-----------------------|-----------------|------------------|---------------|------------------|-----------------|---------------------|
 | Upravljanje projektom               |              23         |                 |                  |               |                  |                 |                     |
 | Opis projektnog zadatka             |                       |        1         |                  |               |                  |         6        |                     |
-| Funkcionalni zahtjevi               |                       |                 |                  |               |                  |         3        |                     |
-| Ostali zahtjevi                     |                       |                 |                  |               |                  |          1       |                     |
+| Funkcionalni zahtjevi               |                       |         4        |                  |               |                  |         3        |                     |
+| Ostali zahtjevi                     |                       |          2       |                  |               |                  |          1       |                     |
 | Dizajn aplikacije                   |        5               |                 |                  |      10         |      2            |         6        |                     |
 | Opis pojedinih obrazaca             |                       |                 |                  |               |         8         |                 |                     |
 | Dijagram obrazaca                   |                       |                 |                  |               |        6          |                 |                     |
@@ -92,12 +92,12 @@
 | Dnevnik sastajanja                  |                       |                 |                  |               |                  |        1         |                     |
 | Popis literature                    |                       |                 |                  |               |                  |         1        |                     |
 | Sastanci                            |          12             |         12        |        12          |      12         |       12           |      12           |         12            |
-| Istraživanje informacija i tehnologija |         5              |        2         |        2          |    4           |       9           |      3           |          10           |
-| Deployment                          |              8         |       4          |       1         |               |                  |                 |                     |
+| Istraživanje informacija i tehnologija |         5              |        10         |        2          |    4           |       9           |      3           |          10           |
+| Deployment                          |              8         |       25          |       1         |               |                  |                 |                     |
 | Izrada baze podataka                |                       |                 |         2       |               |                  |                 |                    |
 | Spajanje s bazom podataka           |                       |                 |         2         |               |                  |                 |                     |
-| Ispitivanje komponenti i sustava           |                       |                 |                  |               |                  |         | 5 |        
-| Backend                             |          2             |        3        |       23         |               |                  |                 |             25        |
+| Ispitivanje komponenti i sustava           |                       |       2          |                  |               |                  |         | 5 |        
+| Backend                             |          2             |        10        |       23         |               |                  |                 |             25        |
 | Frontend                            |           65            |        20        |       1         |               |                  |                 |                     |
 
 # Dijagram pregleda promjena

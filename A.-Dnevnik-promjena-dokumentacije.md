@@ -30,3 +30,4 @@
 | 2.8      | Testovi za ispitivanje sustava dodani    | Patrik Krčma      | 24.01.2025. |
 | 2.9      | Formatiranje slika i sadržaja na Wikiju    | Patrik Krčma      | 24.01.2025. |
 | 3.0     | Popunjavanje uputa za puštanje u pogon.  | Fran Čopčić      | 24.01.2025. |
+| 3.1     | Dodavanje dijagrama pregleda promjena.  | Fran Čopčić      | 24.01.2025. |

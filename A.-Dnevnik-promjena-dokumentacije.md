@@ -26,3 +26,6 @@
 | 2.4      | Izmijenjeni detalji popisa korištenih alata i tehnologija    | Patrik Krčma      | 20.01.2025. |
 | 2.5      | Unos sadržaja pod točku "Ispitivanje komponenti"  | Fran Čopčić      | 22.01.2025. |
 | 2.6      | Dodavanje ključnih izazova i rješenja.  | Fran Čopčić      | 22.01.2025. |
+| 2.7      | Napravljeni testovi za ispitivanje sustava     | Milan Vidaković      | 24.01.2025. |
+| 2.8      | Testovi za ispitivanje sustava dodani    | Patrik Krčma      | 24.01.2025. |
+| 2.9      | Formatiranje slika i sadržaja na Wikiju    | Patrik Krčma      | 24.01.2025. |

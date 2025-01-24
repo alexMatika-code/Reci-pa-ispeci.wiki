@@ -80,7 +80,7 @@
 | Dionici                             |                       |                 |                  |               |                  |         2        |                     |
 | Arhitektura i dizajn sustava        |                       |        2         |         1       |       3        |                  |                 |                    3 |
 | Baza podataka                       |                       |         1      |                  |         3       |                  |                 |                     |
-| Dijagram razreda                    |                       |                 |                  |        12       |                  |                 |                     |
+| Dijagram razreda                    |                       |                 |                  |        14       |                  |                 |                     |
 | Dijagram stanja                     |                       |                 |                  |               |          7        |                 |                     |
 | Dijagram aktivnosti                 |                       |                 |                  |               |          5        |                 |                     |
 | Dijagram komponenti                 |                       |                 |                  |               |                  |        9         |                     |
@@ -92,13 +92,13 @@
 | Dnevnik sastajanja                  |                       |                 |                  |               |                  |        2         |                     |
 | Popis literature                    |                       |                 |                  |               |                  |         1        |                     |
 | Sastanci                            |          12             |         12        |        12          |      12         |       12           |      12           |         12            |
-| Istraživanje informacija i tehnologija |         5              |        10         |        3          |    4           |       9           |      8           |          10           |
+| Istraživanje informacija i tehnologija |         5              |        10         |        3          |    8           |       9           |      8           |          10           |
 | Deployment                          |              8         |       25          |       5         |               |                  |                 |                     |
 | Izrada baze podataka                |                       |                 |         4       |               |                  |                 |                    |
 | Spajanje s bazom podataka           |                       |                 |         3         |               |                  |                 |                     |
 | Ispitivanje komponenti i sustava           |                       |       2          |                  |               |        1          |    1     | 5 |        
-| Backend                             |          2             |        10        |       58         |               |                  |                 |             25        |
-| Frontend                            |           65            |        20        |       1         |               |                  |                 |                     |
+| Backend                             |          2             |        10        |       58         |       25        |                  |                 |             25        |
+| Frontend                            |           65            |        20        |       1         |       40        |                  |                 |                     |
 
 # Dijagram pregleda promjena
 
